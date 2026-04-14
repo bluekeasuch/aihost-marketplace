@@ -1,0 +1,23 @@
+{
+  "name": "aihost-marketplace",
+  "owner": {
+    "name": "Jesus Rodriguez"
+  },
+  "metadata": {
+    "description": "AIHost plugins for publishing AI-generated websites to the AIHost platform"
+  },
+  "plugins": [
+    {
+      "name": "ai-host-plugin",
+      "source": {
+        "source": "github",
+        "repo": "bluekeasuch/ai-host-plugin"
+      },
+      "description": "Sync and publish a local website to AIHost — upload, list, and delete files, then publish.",
+      "version": "1.0.0",
+      "author": {
+        "name": "Jesus Rodriguez"
+      }
+    }
+  ]
+}
